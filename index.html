@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>A Afiliada que Vende na Era da IA</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        shopee: "#ee4d2d",
+                        "shopee-dark": "#d03e1e",
+                        primary: "#ee4d2d",
+                        "background-dark": "#050b14",
+                        "surface-dark": "#0f172a",
+                        "surface-lighter": "#1e293b",
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    backgroundImage: {
+                        'hero-glow': 'radial-gradient(circle at center, rgba(238, 77, 45, 0.15) 0%, rgba(5, 11, 20, 0) 70%)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .text-gradient {
+            background: linear-gradient(90deg, #ee4d2d 0%, #ff8800 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(238, 77, 45, 0.3);
+        }
+
+        .accordion-content {
+            transition: max-height 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+
+        .accordion-input:checked~.accordion-content {
+            max-height: 300px;
+        }
+
+        .accordion-input:checked~label .arrow-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark text-gray-100 font-body">
+    <div class="fixed top-0 w-full z-50 bg-background-dark/90 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-shopee">smart_toy</span>
+                <span class="font-bold text-white tracking-tight">Afiliada<span class="text-shopee">IA</span></span>
+            </div>
+            <a class="bg-shopee hover:bg-shopee-dark text-white text-xs font-bold px-4 py-2 rounded-full transition-colors"
+                href="#oferta">
+                QUERO ACESSAR AGORA
+            </a>
+        </div>
+    </div>
+    <section class="relative pt-32 pb-16 overflow-hidden">
+        <div class="absolute inset-0 bg-hero-glow z-0"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <div class="inline-block bg-shopee/10 border border-shopee/20 rounded-full px-4 py-1 mb-6">
+                <span class="text-shopee text-xs font-bold uppercase tracking-wider">Método Exclusivo para
+                    Afiliados</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-display font-extrabold mb-6 leading-tight max-w-4xl mx-auto">
+                A Afiliada que Vende na <span class="text-gradient">Era da IA</span>
+            </h1>
+            <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-10 font-light">
+                Você posta. Mas não passa dos R$1.000. A diferença não é o produto. É o vídeo que aparece primeiro. Vou
+                te entregar as melhores ferramentas de IA para você criar conteúdo de vídeo para a Shopee, com prompts
+                prontos para copiar, colar e vender. Simples e rápido.
+            </p>
+            <div
+                class="max-w-5xl mx-auto bg-surface-dark border border-white/10 rounded-2xl p-6 md:p-10 mb-12 relative overflow-hidden">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-shopee to-transparent">
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="flex flex-col items-center opacity-70">
+                        <div
+                            class="bg-white/5 rounded-xl p-4 w-full h-64 flex items-center justify-center border border-white/10 mb-4 relative">
+                            <div class="text-center">
+                                <span class="material-symbols-outlined text-6xl text-gray-600 mb-2">inventory_2</span>
+                                <p class="text-sm text-gray-500">Travar na criação</p>
+                                <p class="text-xs text-gray-600">todos os dias...</p>
+                            </div>
+                        </div>
+                        <h3 class="font-bold text-xl text-gray-400">ISSO...</h3>
+                    </div>
+                    <div
+                        class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-surface-dark p-2 rounded-full border border-shopee/50 z-10 shadow-[0_0_15px_rgba(238,77,45,0.4)]">
+                        <span class="material-symbols-outlined text-shopee text-3xl">arrow_forward</span>
+                    </div>
+                    <div class="md:hidden flex justify-center -my-4 z-10">
+                        <span
+                            class="material-symbols-outlined text-shopee text-3xl rotate-90 bg-surface-dark p-2 rounded-full border border-shopee/50">arrow_forward</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="bg-gradient-to-br from-shopee/20 to-purple-900/20 rounded-xl p-1 w-full h-64 border border-shopee/40 mb-4 relative shadow-2xl overflow-hidden group">
+                            <img alt="AI Video"
+                                class="w-full h-full object-cover rounded-lg opacity-80 group-hover:opacity-100 transition-opacity"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6GmYvyUHHC0NIn7M1A_WvryKar8mSEkQEVChTcFcIg7nWijEVya0npLp1WZkxuMMWne4wcIcSSwIrE9j8nzJcNPojdO9bgs4JeXaMvviGDisUHkvbURI5e1i_W5_e7_Cybu-5_6n2z4XxOUnQXVoO-2euV2F2crm9OIVxDHjcEIJYPpODOpuIITKWwBLXnmC_emItAbuGm5UhGeLzJjcODQ1OZfPv4VhZTICCjenT_PL6_2SFqh7hTseqlb4RbRxnZKdLMwR-5TbA" />
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="bg-shopee text-white rounded-full p-3 shadow-lg pulse-animation">
+                                    <span class="material-symbols-outlined">play_arrow</span>
+                                </div>
+                            </div>
+                            <div
+                                class="absolute bottom-2 right-2 bg-black/70 px-2 py-1 rounded text-[10px] text-white font-mono border border-white/20">
+                                IA GERADA
+                            </div>
+                        </div>
+                        <h3 class="font-bold text-xl text-white">VIRA ISSO <span
+                                class="text-shopee text-sm align-top">🔥</span></h3>
+                        <p class="text-sm text-shopee font-medium mt-1">Resultado de tela: até R$3.000,00 por mês</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <a class="bg-shopee hover:bg-shopee-dark text-white font-bold py-4 px-10 rounded-xl shadow-lg shadow-shopee/30 transform hover:-translate-y-1 transition-all duration-300 text-lg flex items-center gap-2"
+                    href="#oferta">
+                    QUERO ACESSAR AGORA
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- NEW SECTION: CAPAZ DE -->
+    <section class="py-20 bg-surface-dark border-y border-white/5">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl md:text-3xl font-display font-medium text-center mb-12 text-gray-300">
+                Com essa estrutura mínima de IA, você <span class="text-gradient font-bold">não precisa entender nada de
+                    tecnologia</span> para se tornar capaz de:
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12 text-sm text-gray-300">
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Escolher o produto mais escalado para anunciar</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Copiar uma estrutura que já funciona com IA, sem passar horas tentando aprender do zero</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Adaptar facilmente para o seu nicho</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Publicar conteúdo com intenção clara todos os dias sem ficar exausta ou perdida. Tudo no seu
+                        tempo.</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Variar o conteúdo de forma autêntica, sem usar os mesmos vídeos que todo mundo, correndo risco de
+                        ter sua conta de afiliada prejudicada</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Criar vídeos com formato estratégico que o algoritmo da Shopee prioriza</p>
+                </div>
+                <div
+                    class="flex items-start gap-4 bg-background-dark p-6 rounded-xl border border-white/5 hover:border-shopee/50 transition md:col-span-2">
+                    <span class="material-symbols-outlined text-shopee shrink-0 text-2xl">check</span>
+                    <p>Criar consistência para manter seu perfil nas primeiras páginas vendendo todo santo dia</p>
+                </div>
+            </div>
+            <div class="flex justify-center mb-24">
+                <a class="bg-shopee hover:bg-shopee-dark text-white font-bold py-4 px-10 rounded-xl shadow-lg shadow-shopee/30 transform hover:-translate-y-1 transition-all duration-300 text-lg flex items-center gap-2"
+                    href="#oferta">
+                    QUERO ACESSAR <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+
+            <div class="text-center">
+                <h3 class="text-3xl font-display font-bold mb-6 text-white">Esses são alguns conteúdos que você vai
+                    criar</h3>
+                <p class="text-gray-400 mb-12 text-lg font-light">O ciclo que repete, escala e vende enquanto você
+                    dorme.</p>
+
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center justify-center mb-12 max-w-5xl mx-auto text-left">
+                    <!-- Imagem -->
+                    <div
+                        class="relative w-full rounded-3xl overflow-hidden shadow-[0_0_40px_rgba(238,77,45,0.15)] border border-white/10 group h-full flex flex-col justify-center">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-tr from-shopee/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none">
+                        </div>
+                        <img src="IMG1.jpeg" alt="Estrutura de Conteúdo"
+                            class="w-full h-auto object-cover transform group-hover:scale-[1.02] transition-transform duration-700">
+                    </div>
+
+                    <!-- Vídeo -->
+                    <div
+                        class="w-full md:w-[80%] mx-auto aspect-[9/16] bg-black rounded-3xl border border-white/10 flex flex-col items-center justify-center relative overflow-hidden group hover:border-shopee/50 transition-all duration-300 shadow-[0_0_40px_rgba(0,0,0,0.5)]">
+                        <video src="Fashion_Video_Generation_Request.mp4" autoplay loop muted playsinline
+                            class="w-full h-full object-cover rounded-3xl"></video>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mt-10">
+                    <a class="bg-shopee hover:bg-shopee-dark text-white font-bold py-4 px-10 rounded-xl shadow-lg shadow-shopee/30 transform hover:-translate-y-1 transition-all duration-300 text-lg flex items-center gap-2"
+                        href="#oferta">
+                        QUERO MINHA MÁQUINA DE VENDAS <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-background-dark relative">
+        <div class="container mx-auto px-4">
+            <!-- PILAR 01 -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-24">
+                <div class="w-full md:w-1/2 order-2 md:order-1">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div
+                            class="bg-surface-dark p-4 rounded-xl border border-white/5 text-center hover:border-shopee/50 transition duration-300">
+                            <span class="material-symbols-outlined text-shopee text-3xl mb-2">verified</span>
+                            <h4 class="font-bold text-sm">Vídeos de Prova</h4>
+                            <p class="text-[10px] text-gray-500">Unboxing & Reviews</p>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-4 rounded-xl border border-white/5 text-center hover:border-shopee/50 transition duration-300">
+                            <span class="material-symbols-outlined text-purple-400 text-3xl mb-2">stars</span>
+                            <h4 class="font-bold text-sm">Vídeos Autoridade</h4>
+                            <p class="text-[10px] text-gray-500">Trabalhados em SEO</p>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-4 rounded-xl border border-white/5 text-center hover:border-shopee/50 transition duration-300">
+                            <span class="material-symbols-outlined text-blue-400 text-3xl mb-2">favorite</span>
+                            <h4 class="font-bold text-sm">Vídeos Conexão</h4>
+                            <p class="text-[10px] text-gray-500">Storytelling Emocional</p>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-4 rounded-xl border border-white/5 text-center hover:border-shopee/50 transition duration-300">
+                            <span class="material-symbols-outlined text-green-400 text-3xl mb-2">payments</span>
+                            <h4 class="font-bold text-sm">Vídeos Conversão</h4>
+                            <p class="text-[10px] text-gray-500">Oferta Direta</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 order-1 md:order-2">
+                    <h3 class="text-3xl font-display font-bold mb-4 text-white">Biblioteca de Formatos de Vídeo para
+                        Shopee</h3>
+                    <ul class="space-y-4 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-shopee font-bold">◆</span>
+                            <span><strong>Vídeos de Prova:</strong> Para mostrar resultado e gerar desejo de compra na
+                                hora.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-shopee font-bold">◆</span>
+                            <span><strong>Vídeos de Autoridade no Produto:</strong> Para criar confiança sem precisar
+                                aparecer todo dia.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-shopee font-bold">◆</span>
+                            <span><strong>Vídeos de Conexão:</strong> Para gerar identificação e aumentar o tempo de
+                                visualização.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-shopee font-bold">◆</span>
+                            <span><strong>Vídeos de Conversão Direta:</strong> Para transformar visualização em clique e
+                                clique em comissão.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-shopee font-bold">◆</span>
+                            <span><strong>Vídeos com Avatar de IA:</strong> Para quem não quer ou não pode aparecer, mas
+                                precisa de conteúdo com rosto.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PILAR 02 -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-24">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-display font-bold mb-4 text-white">Estrutura de Uso de Cada Formato</h3>
+                    <ul class="space-y-4 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-400 font-bold">◆</span>
+                            <span><strong>Guia 'Quando usar':</strong> Para escolher o formato certo de acordo com o
+                                objetivo do vídeo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-400 font-bold">◆</span>
+                            <span><strong>Objetivo Estratégico de Cada Formato:</strong> Para não postar no automático e
+                                sempre saber a intenção do conteúdo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-400 font-bold">◆</span>
+                            <span><strong>Prompts Prontos por Formato:</strong> Para acelerar a criação sem perder força
+                                de venda.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-400 font-bold">◆</span>
+                            <span><strong>CTAs Recomendados:</strong> Para conduzir ação, clique e compra dentro da
+                                Shopee.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="relative bg-surface-lighter rounded-2xl p-6 border border-white/5 shadow-2xl">
+                        <img alt="Workflow Interface"
+                            class="rounded-lg w-full h-full object-cover opacity-80 border border-white/10"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-4aTelgcgdrgo2SW-34-ktzsfNoktvDTNNO3n3antOmH8jksfSE3q0K3e-MuENVxNjWmzD82KLItvB_h8LeZGMsFxTobCLNiaRSlmnzYiZHCz3uF6pnjk-9hQmfqANkGEEsI9vEoqIXRRBsU2yjd8rmYb3BGTr-kbHDj-p4Bv5AmOc0wU5k7w1jWSxrV7myhlDKxTgAi5c7inYTY21VgddJUulFN4aRdtWX6QNgeM_c0kCNdXUT8BliNFbOcnu5wj89-7BHtl7Uro" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="bg-black/80 backdrop-blur px-6 py-3 rounded-xl border border-white/20">
+                                <div class="flex items-center gap-4">
+                                    <span class="flex flex-col items-center">
+                                        <span class="material-symbols-outlined text-gray-400">description</span>
+                                        <span class="text-[10px] text-gray-500 mt-1">Prompt</span>
+                                    </span>
+                                    <span class="material-symbols-outlined text-gray-600">arrow_right_alt</span>
+                                    <span class="flex flex-col items-center">
+                                        <span class="material-symbols-outlined text-gray-400">psychology</span>
+                                        <span class="text-[10px] text-gray-500 mt-1">IA</span>
+                                    </span>
+                                    <span class="material-symbols-outlined text-gray-600">arrow_right_alt</span>
+                                    <span class="flex flex-col items-center">
+                                        <span class="material-symbols-outlined text-shopee">movie</span>
+                                        <span class="text-[10px] text-shopee font-bold mt-1">Vídeo</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ESTRUTURA PROMPT A PROMPT -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-24">
+                <div class="w-full md:w-1/2 order-2 md:order-1">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-surface-dark p-5 rounded-xl border border-red-900/30">
+                            <h4 class="font-bold text-red-500 text-sm mb-2">Eu poderia simplesmente:</h4>
+                            <p class="text-xs text-gray-400 mb-2"><span class="text-red-500 font-bold">✗</span> Te
+                                entregar um ChatGPT aberto para você testar sozinha.</p>
+                            <p class="text-xs text-gray-400"><span class="text-red-500 font-bold">✗</span> Ou uma lista
+                                de ferramentas para você aprender do zero.</p>
+                        </div>
+                        <div class="bg-surface-dark p-5 rounded-xl border border-green-500/30">
+                            <h4 class="font-bold text-green-500 text-sm mb-2">Mas eu decidi ir além:</h4>
+                            <p class="text-xs text-gray-400"><span class="text-green-500 font-bold">✓</span> Te explicar
+                                a lógica por trás de um vídeo de afiliada que vende...</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 order-1 md:order-2">
+                    <h3 class="text-3xl font-display font-bold mb-4 text-white">Estrutura Prompt a Prompt</h3>
+                    <ul class="space-y-4 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Te explicar a lógica por trás de um vídeo de afiliada que vende dentro da
+                                Shopee.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Te entregar essa estrutura prompt a prompt para que você consiga adaptar ao seu
+                                produto sem ficar presa em um único formato.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Te mostrar o que as top afiliadas usam, sem você precisar descobrir por tentativa e
+                                erro.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FERRAMENTAS EXTRAS -->
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-display font-bold mb-4 text-white">Ferramentas Extras</h3>
+                    <ul class="space-y-4 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-400 font-bold">◆</span>
+                            <span><strong>Mapa de implementação:</strong> Para saber exatamente o que criar, em qual
+                                ordem, e quantos vídeos por semana para manter o perfil ativo nas primeiras
+                                páginas.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-400 font-bold">◆</span>
+                            <span><strong>Checklist Rápido de Adaptação:</strong> Para adaptar ao seu produto sem
+                                enfraquecer a mensagem de venda.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-400 font-bold">◆</span>
+                            <span><strong>Banco de títulos para vídeo:</strong> Títulos prontos para nunca mais ficar
+                                sem saber o que escrever na hora de subir o conteúdo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-400 font-bold">◆</span>
+                            <span><strong>Banco de CTAs:</strong> Chamadas para ação estratégicas para finalizar o vídeo
+                                da forma certa, conduzindo o comprador a clicar no produto.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-purple-400 font-bold">◆</span>
+                            <span><strong>Modelo de Organização Semanal:</strong> Para manter consistência e visão do
+                                conteúdo ao longo da semana sem depender de inspiração.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div
+                            class="bg-surface-dark p-5 rounded-xl border border-white/5 group hover:bg-white/5 transition flex flex-col items-center text-center">
+                            <div
+                                class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                                <span class="material-symbols-outlined text-purple-400">map</span>
+                            </div>
+                            <h4 class="font-bold text-gray-200">Mapa</h4>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-5 rounded-xl border border-white/5 group hover:bg-white/5 transition flex flex-col items-center text-center">
+                            <div
+                                class="w-12 h-12 bg-yellow-500/20 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                                <span class="material-symbols-outlined text-yellow-400">checklist</span>
+                            </div>
+                            <h4 class="font-bold text-gray-200">Checklist</h4>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-5 rounded-xl border border-white/5 group hover:bg-white/5 transition flex flex-col items-center text-center">
+                            <div
+                                class="w-12 h-12 bg-blue-500/20 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                                <span class="material-symbols-outlined text-blue-400">title</span>
+                            </div>
+                            <h4 class="font-bold text-gray-200">Títulos</h4>
+                        </div>
+                        <div
+                            class="bg-surface-dark p-5 rounded-xl border border-white/5 group hover:bg-white/5 transition flex flex-col items-center text-center">
+                            <div
+                                class="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                                <span class="material-symbols-outlined text-green-400">touch_app</span>
+                            </div>
+                            <h4 class="font-bold text-gray-200">CTAs</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-surface-dark">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="flex flex-col md:flex-row gap-8">
+                <div
+                    class="w-full md:w-1/2 bg-background-dark p-8 rounded-2xl border border-green-500/30 relative overflow-hidden">
+                    <div class="absolute top-4 right-4 text-green-500/10">
+                        <span class="material-symbols-outlined text-8xl">check_circle</span>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                            É para quem...
+                        </h3>
+                        <ul class="space-y-4 text-sm text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-green-500 text-lg shrink-0">check</span>
+                                <span>É afiliada com conta ativa na Shopee ou quer começar a produzir conteúdo de dentro
+                                    da plataforma, mas tem dificuldade em aprender ferramentas de IA do zero</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-green-500 text-lg shrink-0">check</span>
+                                <span>Já posta com frequência e até teve a primeira comissão, mas não sai dos R$1.000
+                                    por mês</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-green-500 text-lg shrink-0">check</span>
+                                <span>Viu sua renda cair nos últimos meses devido às mudanças na utilização de conteúdo
+                                    dentro da Shopee</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-green-500 text-lg shrink-0">check</span>
+                                <span>Quer autonomia para comprar o que quiser sem pedir permissão a ninguém</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    class="w-full md:w-1/2 bg-background-dark p-8 rounded-2xl border border-red-900/30 relative overflow-hidden">
+                    <div class="absolute top-4 right-4 text-red-500/10">
+                        <span class="material-symbols-outlined text-8xl">cancel</span>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                            Não é para quem...
+                        </h3>
+                        <ul class="space-y-4 text-sm text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-red-500 text-lg shrink-0">close</span>
+                                <span>Acumula conhecimento sem executar</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-red-500 text-lg shrink-0">close</span>
+                                <span>Já fatura R$20.000 por mês só com estruturas de IA para criar conteúdo</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-red-500 text-lg shrink-0">close</span>
+                                <span>Não liga para consistência e só posta quando sente que precisou muito</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 relative overflow-hidden" id="oferta">
+        <div class="absolute inset-0 bg-gradient-to-b from-background-dark via-surface-dark to-black"></div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-shopee/5 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div
+                class="max-w-lg mx-auto bg-surface-lighter border border-shopee/30 rounded-3xl p-8 md:p-12 shadow-[0_0_50px_rgba(238,77,45,0.15)] relative">
+                <div
+                    class="absolute -top-5 left-1/2 -translate-x-1/2 bg-shopee text-white font-bold px-6 py-2 rounded-full uppercase text-xs tracking-widest shadow-lg whitespace-nowrap">
+                    Oferta por Tempo Limitado
+                </div>
+                <div class="text-center mb-8 mt-2">
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">A Afiliada que Vende na Era da IA</h3>
+                    <p class="text-gray-400 text-sm">Acesso Imediato</p>
+                </div>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-green-400 shrink-0">check_circle</span>
+                        <span class="text-gray-300 text-sm"><strong>Biblioteca de Formatos</strong> de Vídeo para
+                            Shopee</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-green-400 shrink-0">check_circle</span>
+                        <span class="text-gray-300 text-sm"><strong>Estrutura de Uso</strong> de Cada Formato</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-green-400 shrink-0">check_circle</span>
+                        <span class="text-gray-300 text-sm"><strong>Estrutura Prompt a Prompt</strong></span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-green-400 shrink-0">check_circle</span>
+                        <span class="text-gray-300 text-sm"><strong>Ferramentas Extras</strong></span>
+                    </div>
+                </div>
+                <div class="text-center border-t border-white/10 pt-8 mb-8">
+                    <p class="text-gray-500 line-through text-sm mb-1">De R$ 197,00</p>
+                    <div class="flex items-center justify-center gap-2 mb-2">
+                        <span class="text-gray-300 text-lg">Por apenas</span>
+                        <span class="text-5xl font-extrabold text-white">8x R$ 4<span
+                                class="text-xl text-gray-400">,90</span></span>
+                    </div>
+                    <p class="text-shopee text-xs font-bold uppercase">ou R$ 37,00 à vista</p>
+                </div>
+                <a class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl text-center text-lg uppercase shadow-lg hover:shadow-green-500/30 transition-all transform hover:-translate-y-1 mb-6 flex items-center justify-center gap-2"
+                    href="#">
+                    QUERO ACESSAR <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+                <div class="flex items-center justify-center gap-4 text-xs text-gray-500">
+                    <div class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-xs">lock</span> Pagamento Seguro
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-xs">bolt</span> Acesso Imediato
+                    </div>
+                </div>
+                <div class="mt-8 bg-surface-dark border border-white/5 rounded-lg p-4 flex items-center gap-4">
+                    <div class="w-12 h-12 bg-shopee/10 rounded-full flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-shopee text-2xl">verified_user</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-sm">7 dias de garantia incondicional</h4>
+                        <p class="text-[10px] text-gray-400">Se não gostar, devolvemos 100% do seu dinheiro.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto mt-24">
+                <div
+                    class="bg-surface-dark rounded-3xl p-8 border border-white/10 flex flex-col md:flex-row items-center gap-8">
+                    <div
+                        class="w-32 h-32 md:w-48 md:h-48 rounded-full overflow-hidden shrink-0 border-4 border-shopee/30">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Author" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2">[SEU NOME] é referência em IA para
+                            afiliadas Shopee.</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            [Aqui você coloca sua história: de onde veio, o que virou, o que descobriu que mudou seus
+                            resultados dentro da Shopee. A narrativa que conecta com quem está lendo.]
+                        </p>
+                        <p class="text-gray-300 text-sm font-medium mb-6">
+                            E agora quer te ajudar a criar vídeos que vendem, para você parar de travar na hora de criar
+                            conteúdo.
+                        </p>
+                        <a href="#oferta"
+                            class="inline-flex items-center gap-2 text-shopee font-bold hover:text-white transition-colors">
+                            QUERO ACESSAR <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="py-20 bg-background-dark">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-center mb-10 text-white">
+                Perguntas Frequentes
+            </h2>
+            <div class="space-y-3">
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq1" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq1">
+                        <span class="font-semibold text-sm text-gray-200">Esse material serve para qualquer nicho dentro
+                            da Shopee?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            Sim. As estruturas trabalham formato, narrativa e condução do comprador, não produtos
+                            específicos. Você adapta o conteúdo ao seu produto, mantendo a lógica estratégica do
+                            formato.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq2" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq2">
+                        <span class="font-semibold text-sm text-gray-200">Eu preciso ter experiência com criação de
+                            conteúdo para usar?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            Não. O material foi feito exatamente para quem trava na hora de criar. Os prompts já estão
+                            prontos, você só adapta para o seu produto.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq3" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq3">
+                        <span class="font-semibold text-sm text-gray-200">Isso funciona mesmo se eu tiver poucas
+                            visualizações?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            Sim. A estrutura é feita para gerar tráfego orgânico dentro da Shopee. Quanto mais você
+                            aplica com consistência, mais o algoritmo te favorece.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq4" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq4">
+                        <span class="font-semibold text-sm text-gray-200">Eu posso adaptar os vídeos para o meu jeito de
+                            criar?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            Sim. A estrutura é um ponto de partida, não uma camisa de força. Você entende a lógica e
+                            cria com a sua cara.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq5" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq5">
+                        <span class="font-semibold text-sm text-gray-200">Em quanto tempo eu consigo aplicar o
+                            material?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            No mesmo dia que você acessar. Os prompts são plug and play. Você lê, adapta e sobe o
+                            conteúdo.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-dark rounded-lg overflow-hidden border border-white/5">
+                    <input class="hidden accordion-input" id="faq6" type="checkbox" />
+                    <label class="flex items-center justify-between p-5 cursor-pointer hover:bg-white/5 transition"
+                        for="faq6">
+                        <span class="font-semibold text-sm text-gray-200">Funciona mesmo se eu não entender nada de
+                            tecnologia?</span>
+                        <span
+                            class="material-symbols-outlined text-gray-500 transform transition-transform arrow-icon">keyboard_arrow_down</span>
+                    </label>
+                    <div class="accordion-content bg-background-dark">
+                        <p class="p-5 text-sm text-gray-400 border-t border-white/5">
+                            Foi feito justamente para isso. Você não precisa saber como a IA funciona. Você só precisa
+                            copiar o prompt, colocar o seu produto e postar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center border-t border-white/10 pt-16">
+                <h3 class="text-3xl font-display font-bold text-white mb-6">Pare de travar seus ganhos.</h3>
+                <p class="text-gray-400 mb-10 text-lg max-w-2xl mx-auto">
+                    Tenha acesso ao passo a passo para criar os melhores conteúdos com IA dentro da Shopee, mesmo que
+                    você não entenda nada de tecnologia. Eu fiz o mais difícil por você.
+                </p>
+                <a class="bg-shopee hover:bg-shopee-dark text-white font-bold py-5 px-12 rounded-xl text-xl uppercase shadow-lg shadow-shopee/30 transition-all transform hover:-translate-y-1 inline-flex items-center gap-2"
+                    href="#oferta">
+                    QUERO AGORA <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-gray-600 text-xs py-10 border-t border-white/5">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center items-center gap-2 mb-4">
+                <span class="material-symbols-outlined text-shopee">smart_toy</span>
+                <span class="font-bold text-gray-400">Afiliada<span class="text-shopee">IA</span></span>
+            </div>
+            <p class="mb-4">Copyright 2026 © | Todos os direitos reservados</p>
+            <p class="max-w-xl mx-auto text-[10px] text-gray-700">
+                Os resultados podem variar de pessoa para pessoa. Este produto não garante a obtenção de resultados.
+                Qualquer referência ao desempenho de uma estratégia não deve ser interpretada como uma garantia de
+                resultados.
+            </p>
+            <div class="mt-6 space-x-4">
+                <a class="hover:text-shopee transition" href="#">Termos de Uso</a>
+                <a class="hover:text-shopee transition" href="#">Políticas de Privacidade</a>
+                <a class="hover:text-shopee transition" href="#">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
